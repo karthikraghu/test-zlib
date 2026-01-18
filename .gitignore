@@ -1,0 +1,30 @@
+# build artifacts
+*.o
+*.obj
+*.so
+*.dll
+*.exe
+*.pdb
+*.lib
+
+# configure/build generated files
+config.log
+config.status
+Makefile
+Makefile.in
+cmake_install.cmake
+CMakeFiles/
+CMakeCache.txt
+
+# VS/IDE
+.vscode/
+*.user
+*.suo
+
+# archives
+*.zip
+*.tar
+*.gz
+
+# minizip test artifacts
+minigzip
